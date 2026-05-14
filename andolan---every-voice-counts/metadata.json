@@ -1,0 +1,12 @@
+{
+  "name": "Andolan - Every Voice Counts",
+  "description": "A platform to showcase and track social protests across India, focusing on unemployment, education, and social justice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Google Maps Integration",
+    "User Registration",
+    "News Updates"
+  ]
+}
